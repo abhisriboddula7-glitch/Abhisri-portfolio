@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abhisri | Data Science, AI & Python Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Abhisri, a B.Tech Computer Science (Data Science) student at Vignan's Institute of Technology & Management for Women. Explore Python, AI, and Data Analytics projects."
+    />
+    <meta
+      name="keywords"
+      content="Abhisri, Data Science Portfolio, AI Enthusiast, Python Developer, Data Analyst, Machine Learning, B.Tech CSE Data Science, Vignan's Institute of Technology"
+    />
+    <meta name="author" content="Abhisri" />
+    <meta name="theme-color" content="#7c3aed" />
+
+    <!-- OpenGraph Social Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Abhisri Portfolio" />
+    <meta property="og:title" content="Abhisri | Data Science, AI & Python Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Building Intelligent Solutions Through Data & Technology. Explore Abhisri's Python, Data Science, and AI projects, certifications, and resume."
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Abhisri | Data Science, AI & Python Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Building Intelligent Solutions Through Data & Technology. Explore Abhisri's Python, Data Science, and AI projects, certifications, and resume."
+    />
+
+    <!-- Google Fonts: Plus Jakarta Sans (Display), DM Sans (Body), JetBrains Mono (Tabular/Code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abhisri",
+        "jobTitle": "B.Tech Computer Science (Data Science) Student",
+        "description": "Computer Science Engineering student passionate about AI, Data Science, Machine Learning, Python, and Data Analytics.",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Vignan's Institute of Technology & Management for Women"
+        },
+        "knowsAbout": [
+          "Python",
+          "Data Science",
+          "Machine Learning",
+          "Generative AI",
+          "SQL",
+          "Power BI",
+          "Data Analysis",
+          "Image Processing"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('abhisri_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAFAFC] text-[#0B0B10] dark:bg-[#09090D] dark:text-[#F4F4F8] antialiased selection:bg-violet-500/20 selection:text-violet-700 dark:selection:text-violet-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,11 +1,24 @@
-<div align="center">
+# Abhisri — Personal Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A responsive, standalone React + TypeScript + Vite portfolio built with Tailwind CSS and Lucide icons.
 
-  <h1>Built with AI Studio</h2>
+## Local Development (VS Code)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+Open `http://localhost:3000` in your browser.
 
-</div>
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Customizing Content & Links
+
+- Edit `src/data/portfolio.ts` to permanently update your bio, social links (`github`, `linkedin`, `email`), project repository/demo URLs, skills, and certifications.
+- You can also update profile links, project URLs, upload certificate images/PDFs, replace your portrait photo, and upload a custom resume PDF directly in the browser UI (stored in `localStorage`).
